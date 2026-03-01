@@ -3,7 +3,7 @@
     <h1 class="text-center mb-4">Employee List</h1>
     <div class="row">
       <div
-        class="col-md-3"
+        class="col-md-4"
         v-for="employee in employees"
         :key="employee.emp_id"
       >
@@ -15,7 +15,7 @@
               employee.image
             "
             width="80%"
-            height="250"
+            height="300"
             class="card-img-top"
             :alt="employee.first_name"
           />
